@@ -1,0 +1,6 @@
+{
+  "name": "Tarot Meanings & Decks",
+  "description": "Explore tarot card meanings in a 3-column grid, manage custom local decks, and perform tarot readings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
